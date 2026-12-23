@@ -4,6 +4,8 @@ run-name: >-
   Fork build Linux ARM64 Host + Computer
 
 on:
+  push:
+    branches: ["ci/fork-build-linux-arm64-computer"]
   workflow_dispatch:
 
 permissions:
